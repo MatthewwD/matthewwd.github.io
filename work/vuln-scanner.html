@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Code vulnerability scanner, Matthew Docherty</title>
+<meta name="description" content="A team web app that checks uploaded source code for security flaws using machine learning. My part was the front end: uploading code safely, and turning the model&#x27;s results into charts someone without a security background can read.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Code vulnerability scanner, Matthew Docherty">
+<meta property="og:description" content="A team web app that checks uploaded source code for security flaws using machine learning. My part was the front end: uploading code safely, and turning the model&#x27;s results into charts someone without a security background can read.">
+<meta property="og:site_name" content="Matthew Docherty">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Matthew Docherty">
+<meta property="article:author" content="https://www.linkedin.com/in/matthew-vw-docherty">
+<meta property="article:published_time" content="2026-12-24T14:03:25+11:00">
+<meta name="publish_date" property="og:publish_date" content="2026-12-24T14:03:25+11:00">
+<meta property="og:url" content="https://matthewwd.github.io/work/vuln-scanner.html">
+<meta property="og:image" content="https://matthewwd.github.io/media/vuln-scanner/share.jpg?v=8d4c4998">
+<link rel="canonical" href="https://matthewwd.github.io/work/vuln-scanner.html">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/icon-32.png">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<meta name="theme-color" content="#16120f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Hanken+Grotesk:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../assets/site.css?v=9a92c613">
+<link rel="preload" as="image" href="../assets/backdrop.webp">
+<script src="../assets/site.js?v=025d49f5" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap top">
+  <a class="name" href="../index.html">Matthew Docherty</a>
+  <nav aria-label="Pages"><span class="pages"><a class="link" href="../projects.html" aria-current="page">Projects</a><a class="link" href="../about.html">About</a><a class="link" href="../record.html">Record</a></span><a class="btn line cv" href="../assets/Matthew_Docherty_CV.pdf"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg>CV</a><a class="btn" href="mailto:to_mattd@hotmail.com">Email me</a></nav>
+</div></header>
+<main id="main">
+<div class="band">
+  <img class="bg" src="../assets/backdrop.webp" alt="">
+  <div class="wrap"><section class="pagehead"><a class="crumb" href="../projects.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>All projects</a><h1>Code vulnerability scanner</h1><p class="lede">A team web app that checks uploaded source code for security flaws using machine learning. My part was the front end: uploading code safely, and turning the model&#x27;s results into charts someone without a security background can read.</p><dl class="strip"><div><dt>Result</dt><dd><span class="kind">Team</span><span class="grade g-d">Distinction <span class="num">75</span></span></dd></div><div><dt>Type</dt><dd>Web app, front end</dd></div><div><dt>When and who</dt><dd>2025, team of 3</dd></div><div class="unit-cell"><dt>Unit</dt><dd>Computing Technology Innovation Project <span class="code">COS30049</span></dd></div></dl></section></div>
+</div>
+<div class="wrap">
+<div class="piece">
+  <figure class="fig"><div class="frame"><img src="../media/vuln-scanner/vuln-scanner-01.webp" alt="Heatmap of how strongly the code features the model looks at (user input, database operations, validation and others) relate to each other." loading="eager" width="1000" height="800"></div><figcaption>From the team&#x27;s analysis: how the code features the model uses relate to each other.</figcaption></figure>
+  <p class="angle">Making a technical result understandable: the screens between a machine-learning model and the person who has to act on it.</p><section class="brief"><div><h2>My part</h2><p>Team of 3: project overseer and lead web developer. Built the React front end (input checks, error messages, pie chart and heatmap of the results); teammates built the models and the back end.</p></div></section>
+  
+  <div class="story"><section class="chapter"><h2>The brief</h2><p>Help developers catch security flaws before their code ships. Our team of three built a web app: paste in some code, a machine-learning model judges which kind of vulnerability it most likely contains, and the answer comes back on the same page.</p></section><section class="chapter"><h2>What I did</h2><ul><li>Project overseer and lead web developer in our project plan, which scored 13.3 out of 15. I weighed the change requests in its log, including turning down a mid-project switch to heavier machine-learning tools that would have put the schedule at risk.</li><li>Built the front end in React: code is checked before it is sent, problems show as a clear message rather than a broken page, and the request goes to the team&#x27;s model.</li><li>Showed one result two ways: a pie chart of the likely categories and a heatmap of how confident the model is in each, so it reads by number or by colour, without a security background.</li></ul></section><section class="chapter"><h2>The result</h2><p>The unit finished at 75, a Distinction. The models were my teammates&#x27; work. My part was the screens between them and the person who has to act on the answer, which is the part I&#x27;d now do as a business analyst.</p></section></div>
+  <section class="gallery" aria-label="More pictures"><figure class="fig solo"><div class="frame"><img src="../media/vuln-scanner/vuln-scanner-02.webp" alt="Bar chart showing the training data split roughly evenly: about 35,000 safe and 36,000 vulnerable samples." loading="lazy" width="800" height="600"></div><figcaption>The training data was balanced: roughly as many vulnerable samples as safe ones.</figcaption></figure></section>
+  
+  <section class="brief skills"><div><h2>My skills</h2><p>React front end, Upload checks (file type, size, empty files), Charts of the results (heatmap, pie), Working with the team&#x27;s model API</p></div><div><h2>The team's side</h2><p>Machine-learning models (a classifier and a severity model), Python backend</p></div></section>
+</div>
+<nav class="pager" aria-label="More projects"><a class="prev" href="statistics.html"><span>Previous project</span><strong>Statistical analysis of a mental-health dataset</strong></a><a class="next" href="vibe-servo.html"><span>Next project</span><strong>Pedro</strong></a></nav>
+</div>
+<section class="band end" aria-labelledby="h-end">
+  <img class="bg" src="../assets/backdrop.webp" alt="" loading="lazy">
+  <h2 id="h-end">Looking for a 2027 graduate role in business analysis.</h2>
+  <div class="acts"><a class="btn big fill" href="mailto:to_mattd@hotmail.com">Email me</a><a class="btn big ghost" href="../assets/Matthew_Docherty_CV.pdf">Download my CV</a></div>
+  <a class="ats" href="../assets/Matthew_Docherty_CV_ATS.pdf" title="Plain-text CV for applicant tracking systems" aria-label="Plain-text CV for applicant tracking systems"><span aria-hidden="true">🤖</span>ATS CV</a>
+  <p class="facts"><span>Melbourne</span><span>Australian citizen</span><span>Available with two weeks&#x27; notice</span></p>
+</section>
+</main>
+<footer class="wrap foot"><span></span><nav aria-label="Elsewhere"><a href="https://www.linkedin.com/in/matthew-vw-docherty">LinkedIn</a></nav></footer>
+</body>
+</html>

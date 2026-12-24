@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Penny, Matthew Docherty</title>
+<meta name="description" content="A budgeting app built around one question: how much can I still spend before my next pay? Card taps log themselves, and everything else takes a few seconds.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Penny, Matthew Docherty">
+<meta property="og:description" content="A budgeting app built around one question: how much can I still spend before my next pay? Card taps log themselves, and everything else takes a few seconds.">
+<meta property="og:site_name" content="Matthew Docherty">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Matthew Docherty">
+<meta property="article:author" content="https://www.linkedin.com/in/matthew-vw-docherty">
+<meta property="article:published_time" content="2026-12-24T14:03:25+11:00">
+<meta name="publish_date" property="og:publish_date" content="2026-12-24T14:03:25+11:00">
+<meta property="og:url" content="https://matthewwd.github.io/work/vibe-penny.html">
+<meta property="og:image" content="https://matthewwd.github.io/media/vibe-penny/share.jpg?v=565b2c01">
+<link rel="canonical" href="https://matthewwd.github.io/work/vibe-penny.html">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/icon-32.png">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<meta name="theme-color" content="#16120f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Hanken+Grotesk:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../assets/site.css?v=9a92c613">
+<link rel="preload" as="image" href="../assets/backdrop.webp">
+<script src="../assets/site.js?v=025d49f5" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap top">
+  <a class="name" href="../index.html">Matthew Docherty</a>
+  <nav aria-label="Pages"><span class="pages"><a class="link" href="../projects.html" aria-current="page">Projects</a><a class="link" href="../about.html">About</a><a class="link" href="../record.html">Record</a></span><a class="btn line cv" href="../assets/Matthew_Docherty_CV.pdf"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg>CV</a><a class="btn" href="mailto:to_mattd@hotmail.com">Email me</a></nav>
+</div></header>
+<main id="main">
+<div class="band">
+  <img class="bg" src="../assets/backdrop.webp" alt="">
+  <div class="wrap"><section class="pagehead"><a class="crumb" href="../projects.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>All projects</a><h1>Penny</h1><p class="lede">A budgeting app built around one question: how much can I still spend before my next pay? Card taps log themselves, and everything else takes a few seconds.</p><dl class="strip"><div><dt>Built</dt><dd><span class="kind now">In progress</span><span class="own">My own project</span></dd></div><div><dt>Type</dt><dd>Budgeting app</dd></div><div><dt>When and who</dt><dd>2026, in my own time, ongoing</dd></div></dl></section></div>
+</div>
+<div class="wrap">
+<div class="piece">
+  <figure class="fig"><div class="frame"><img src="../media/vibe-penny/vibe-penny-01.webp" alt="Penny&#x27;s first screen on a phone: Left to spend in large type with a bar showing how far through the pay it is, the days until payday, an amount that&#x27;s safe to move to savings with an I moved it button, dot counts for work lunches and takeaway against last pay, and a tick saying it matches the bank." loading="eager" width="1000" height="1200"></div><figcaption>The first screen answers one question: how much is left to spend until payday. (All figures here are made up for the demo.)</figcaption></figure>
+  <p class="angle">Replacing an off-the-shelf product with a better fit for one user: auditing its features, keeping the ones that earned their place, and redesigning when real use showed it was too much. Then checking the numbers against the bank, line by line, before trusting them.</p><section class="brief"><div><h2>My part</h2><p>Product owner and analyst. I listed what the app I was replacing did, chose what to keep, tested it on my own spending and decided what shipped. The code was written with Claude Code, under my direction.</p></div></section>
+  
+  <div class="story"><section class="chapter"><h2>The problem</h2><p>I used a budgeting app on a subscription, and the things that annoyed me about it were things I couldn&#x27;t change. I wanted my own: one that budgets from payday to payday, the way I&#x27;m actually paid, and that I can reshape whenever something doesn&#x27;t work for me.</p></section><section class="chapter"><h2>How I worked</h2><ul><li>Started from the old app&#x27;s full feature list and kept only what I really used, so the first version replaced it on day one.</li><li>Chose the screens from mockup rounds before anything was built.</li><li>Listened to my own frustration: once it was live I found it overwhelming, with too many numbers and no clear reason to look at any of them. I went back to questions (what do I open it for, what do I do next) and rebuilt the overview around one figure: what&#x27;s left to spend until payday.</li><li>Set design rules from that review and kept to them: show, don&#x27;t explain, so meaning comes from colour and shape (money in is green, money out is red) rather than paragraphs of help text.</li><li>Imported a year of bank statements and reconciled the app against the bank to the cent, settling each mismatch (doubled entries, shared bills, money paid back) one by one.</li><li>Changed the spending bars after testing what I thought they meant: full is what I spent in the last pay, and a bar turns red when I pass it.</li></ul></section><section class="chapter"><h2>How it works</h2><p>When I tap my card, a phone shortcut sends the amount and the shop to the app, which files it under a category and lets me know it&#x27;s been added. Anything else I type in a line (&quot;coffee $5&quot;) or snap as a receipt, and a language model turns it into a draft entry for me to confirm. A daily job logs bills when they&#x27;re due and warns me before a budget runs out.</p></section><section class="chapter"><h2>Private by design</h2><p>It runs on my home server and only my own devices can reach it. It never asks for a bank login: statements come in only when I import them myself.</p></section></div>
+  <section class="gallery" aria-label="More pictures"><figure class="fig"><div class="frame"><img src="../media/vibe-penny/vibe-penny-02.webp" alt="The Spending screen: a total with a bar, then a bar for each group (bills, groceries, eating out, dates, car and transport, everything else). Each is full at what was spent there all of last pay, and the Dates bar is red because it has gone past that." loading="lazy" width="1000" height="1420"></div><figcaption>Each bar is full at what I spent there all of last pay, and turns red once I pass it.</figcaption></figure><figure class="fig"><div class="frame"><img src="../media/vibe-penny/vibe-penny-03.webp" alt="The History screen: a month with arrows either side, money spent in red and money that came in in green, a tick saying it matches the bank, then each day in its own box with that day&#x27;s entries." loading="lazy" width="958" height="1600"></div><figcaption>History, one month at a time: money out in red, money in in green, each day in its own box.</figcaption></figure></section>
+  
+  <section class="brief skills"><div><h2>Skills and tools</h2><p>Requirements elicitation, Feature prioritisation, Information design, Data reconciliation, Usability testing, FastAPI, SQLite, AI-assisted development</p></div></section>
+</div>
+<nav class="pager" aria-label="More projects"><a class="prev" href="vibe-servo.html"><span>Previous project</span><strong>Pedro</strong></a><a class="next" href="vibe-scout.html"><span>Next project</span><strong>Scout</strong></a></nav>
+</div>
+<section class="band end" aria-labelledby="h-end">
+  <img class="bg" src="../assets/backdrop.webp" alt="" loading="lazy">
+  <h2 id="h-end">Looking for a 2027 graduate role in business analysis.</h2>
+  <div class="acts"><a class="btn big fill" href="mailto:to_mattd@hotmail.com">Email me</a><a class="btn big ghost" href="../assets/Matthew_Docherty_CV.pdf">Download my CV</a></div>
+  <a class="ats" href="../assets/Matthew_Docherty_CV_ATS.pdf" title="Plain-text CV for applicant tracking systems" aria-label="Plain-text CV for applicant tracking systems"><span aria-hidden="true">🤖</span>ATS CV</a>
+  <p class="facts"><span>Melbourne</span><span>Australian citizen</span><span>Available with two weeks&#x27; notice</span></p>
+</section>
+</main>
+<footer class="wrap foot"><span></span><nav aria-label="Elsewhere"><a href="https://www.linkedin.com/in/matthew-vw-docherty">LinkedIn</a></nav></footer>
+</body>
+</html>

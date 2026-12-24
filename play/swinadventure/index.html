@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SwinAdventure</title>
+<base href="./">
+<style>
+  html, body { margin: 0; height: 100%; background: #16120f; color: #e6e9ed; }
+  main { height: 100%; box-sizing: border-box; display: flex; flex-direction: column; padding: 14px; gap: 10px;
+    font: 15px/1.55 ui-monospace, "Cascadia Mono", Consolas, monospace; }
+  #out { flex: 1; overflow-y: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
+  #out .you { color: #ee8f66; }
+  #out .dim { color: #8e99a5; }
+  form { display: flex; gap: 8px; align-items: center; }
+  form span { color: #ee8f66; }
+  input { flex: 1; min-width: 0; font: inherit; font-size: 16px; color: #f4ede6; background: #201b17; border: 0; border-radius: 8px; padding: 10px 12px;
+    box-shadow: inset 0 0 0 1px #2a2e34; }
+  input:focus { outline: 2px solid #ee8f66; outline-offset: 1px; }
+</style>
+</head>
+<body>
+<main>
+  <div id="out" aria-live="polite"><div class="dim">Loading the game…</div></div>
+  <form id="f" autocomplete="off"><span aria-hidden="true">&gt;</span>
+    <input id="in" aria-label="Your command" placeholder="Type here, then press Enter" disabled></form>
+</main>
+<script>
+window.adventure = (() => {
+  const out = document.getElementById("out");
+  const add = (text, cls) => { const d = document.createElement("div"); d.textContent = text; if (cls) d.className = cls; out.append(d); out.scrollTop = out.scrollHeight; };
+  return { print: (line) => add(line), echo: (line) => add("> " + line, "you"), clear: () => (out.textContent = "") };
+})();
+</script>
+<script src="_framework/blazor.webassembly.js" autostart="false"></script>
+<script>
+(async () => {
+  const input = document.getElementById("in");
+  adventure.clear();
+  await Blazor.start();
+  input.disabled = false;
+  input.focus({ preventScroll: true });
+  document.getElementById("f").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const line = input.value;
+    input.value = "";
+    adventure.echo(line);
+    DotNet.invokeMethod("SwinAdventureWeb", "Submit", line);
+  });
+})();
+</script>
+</body>
+</html>

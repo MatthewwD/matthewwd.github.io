@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DevOps pipeline and cloud deployments, Matthew Docherty</title>
+<meta name="description" content="How software reaches users. In a team of four I wrote the app at the centre of our delivery pipeline and the decisions document that set how everyone&#x27;s parts fit together. Separately, I deployed four apps on my own: Windows installers, Azure, AWS and Docker.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="DevOps pipeline and cloud deployments, Matthew Docherty">
+<meta property="og:description" content="How software reaches users. In a team of four I wrote the app at the centre of our delivery pipeline and the decisions document that set how everyone&#x27;s parts fit together. Separately, I deployed four apps on my own: Windows installers, Azure, AWS and Docker.">
+<meta property="og:site_name" content="Matthew Docherty">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Matthew Docherty">
+<meta property="article:author" content="https://www.linkedin.com/in/matthew-vw-docherty">
+<meta property="article:published_time" content="2026-12-24T14:03:25+11:00">
+<meta name="publish_date" property="og:publish_date" content="2026-12-24T14:03:25+11:00">
+<meta property="og:url" content="https://matthewwd.github.io/work/devops-cloud.html">
+<meta property="og:image" content="https://matthewwd.github.io/media/devops-cloud/share.jpg?v=46587b73">
+<link rel="canonical" href="https://matthewwd.github.io/work/devops-cloud.html">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/icon-32.png">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<meta name="theme-color" content="#16120f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Hanken+Grotesk:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../assets/site.css?v=9a92c613">
+<link rel="preload" as="image" href="../assets/backdrop.webp">
+<script src="../assets/site.js?v=025d49f5" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap top">
+  <a class="name" href="../index.html">Matthew Docherty</a>
+  <nav aria-label="Pages"><span class="pages"><a class="link" href="../projects.html" aria-current="page">Projects</a><a class="link" href="../about.html">About</a><a class="link" href="../record.html">Record</a></span><a class="btn line cv" href="../assets/Matthew_Docherty_CV.pdf"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg>CV</a><a class="btn" href="mailto:to_mattd@hotmail.com">Email me</a></nav>
+</div></header>
+<main id="main">
+<div class="band">
+  <img class="bg" src="../assets/backdrop.webp" alt="">
+  <div class="wrap"><section class="pagehead"><a class="crumb" href="../projects.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>All projects</a><h1>DevOps pipeline and cloud deployments</h1><p class="lede">How software reaches users. In a team of four I wrote the app at the centre of our delivery pipeline and the decisions document that set how everyone&#x27;s parts fit together. Separately, I deployed four apps on my own: Windows installers, Azure, AWS and Docker.</p><dl class="strip"><div><dt>Result</dt><dd><span class="kind">Team</span><span class="grade g-d">Distinction <span class="num">75</span></span></dd></div><div><dt>Type</dt><dd>Delivery pipeline, cloud</dd></div><div><dt>When and who</dt><dd>2026, team of 4, plus four solo tasks</dd></div><div class="unit-cell"><dt>Unit</dt><dd>Software Deployment and Evolution <span class="code">SWE40006</span></dd></div></dl><div class="acts"><a class="btn" href="https://github.com/MatthewwD/Software-Deployment-Task2">Installer task (code)</a><a class="btn" href="https://github.com/MatthewwD/swe40006-task4-docker">Docker task (code)</a></div></section></div>
+</div>
+<div class="wrap">
+<div class="piece">
+  <figure class="fig"><div class="frame"><img src="../media/devops-cloud/devops-cloud-01.webp" alt="A small Windows app, installed by my custom-built installer, open and running on the desktop." loading="eager" width="1600" height="900"></div><figcaption>Solo task: my custom-built Windows installer, and the app it installed, running.</figcaption></figure>
+  <p class="angle">Agreeing how a team&#x27;s parts fit together, in writing, before building; and first-hand knowledge of the delivery pipeline a business analyst works alongside.</p><section class="brief"><div><h2>My part</h2><p>Group pipeline project, team of 4 (10 of 34 commits mine): set up the project skeleton, wrote the app at its centre (/health and /metrics endpoints, the build-status dashboard, deployment history in SQLite, their tests) and the README and decisions doc. Teammates wrote the pipeline and rollback workflows. The four deployment tasks were solo.</p></div></section>
+  
+  <div class="story"><section class="chapter"><h2>The brief</h2><p>Get a web app from a developer&#x27;s commit to real users safely. In a team of four: a pipeline that tests every change, ships it to a staging server, promotes the same tested build to production, watches it and can roll it back. On my own: four smaller tasks deploying apps to Windows, Azure, AWS and Docker.</p></section><section class="chapter"><h2>What I did</h2><ul><li>Set up the project and wrote the decisions document before anyone built anything: one table fixing the ports, health check, metrics, settings, database and deployment command that every teammate&#x27;s part depended on, with the open questions listed for the team to settle.</li><li>Built the app at the centre of the pipeline: health and metrics endpoints for monitoring, a record of every deployment, and the build-status dashboard, with tests for each.</li><li>Wrote the report&#x27;s objectives, target architecture and diagram, a step-by-step deployment run, and the evaluation and lessons learned. I checked every figure against the real pipeline runs: 19 tests, all of the code covered.</li><li>Solo: a custom Windows installer, an Azure web app, AWS (a server, a managed database with scheduled backups, and access roles) and a Docker container.</li></ul></section><section class="chapter"><h2>The result</h2><p>The unit finished at 75, a Distinction. Writing the decisions down first meant four people&#x27;s parts fitted together. One question I raised there became the pipeline&#x27;s rule: production only receives a build that has already passed on staging.</p></section></div>
+  
+  
+  <section class="brief skills"><div><h2>My skills</h2><p>Decisions document and README for the team, Python web app with health and metrics endpoints, Deployment history in SQLite, Tests for my code (pytest), AWS: EC2, RDS and S3 backups with IAM roles, Fixing a database connection that required SSL, Azure App Service, Windows installers (WiX), Docker</p></div><div><h2>The team's side</h2><p>GitHub Actions pipeline in four stages, Promoting one Docker image from staging to production, Prometheus and Grafana monitoring, Rollback workflows</p></div></section>
+</div>
+<nav class="pager" aria-label="More projects"><a class="prev" href="digital-shores.html"><span>Previous project</span><strong>Digital Shores</strong></a><a class="next" href="favourite-books.html"><span>Next project</span><strong>Favourite Books online store</strong></a></nav>
+</div>
+<section class="band end" aria-labelledby="h-end">
+  <img class="bg" src="../assets/backdrop.webp" alt="" loading="lazy">
+  <h2 id="h-end">Looking for a 2027 graduate role in business analysis.</h2>
+  <div class="acts"><a class="btn big fill" href="mailto:to_mattd@hotmail.com">Email me</a><a class="btn big ghost" href="../assets/Matthew_Docherty_CV.pdf">Download my CV</a></div>
+  <a class="ats" href="../assets/Matthew_Docherty_CV_ATS.pdf" title="Plain-text CV for applicant tracking systems" aria-label="Plain-text CV for applicant tracking systems"><span aria-hidden="true">🤖</span>ATS CV</a>
+  <p class="facts"><span>Melbourne</span><span>Australian citizen</span><span>Available with two weeks&#x27; notice</span></p>
+</section>
+</main>
+<footer class="wrap foot"><span></span><nav aria-label="Elsewhere"><a href="https://www.linkedin.com/in/matthew-vw-docherty">LinkedIn</a></nav></footer>
+</body>
+</html>

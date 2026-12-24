@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chess, Matthew Docherty</title>
+<meta name="description" content="A complete chess game in C#, designed from scratch: legal-move previews, captures, pawn promotion, and check, checkmate and stalemate detection.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Chess, Matthew Docherty">
+<meta property="og:description" content="A complete chess game in C#, designed from scratch: legal-move previews, captures, pawn promotion, and check, checkmate and stalemate detection.">
+<meta property="og:site_name" content="Matthew Docherty">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Matthew Docherty">
+<meta property="article:author" content="https://www.linkedin.com/in/matthew-vw-docherty">
+<meta property="article:published_time" content="2026-12-24T14:03:25+11:00">
+<meta name="publish_date" property="og:publish_date" content="2026-12-24T14:03:25+11:00">
+<meta property="og:url" content="https://matthewwd.github.io/work/chess.html">
+<meta property="og:image" content="https://matthewwd.github.io/media/chess/share.jpg?v=82f9f4d3">
+<link rel="canonical" href="https://matthewwd.github.io/work/chess.html">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/icon-32.png">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<meta name="theme-color" content="#16120f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Hanken+Grotesk:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../assets/site.css?v=9a92c613">
+<link rel="preload" as="image" href="../assets/backdrop.webp">
+<script src="../assets/site.js?v=025d49f5" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap top">
+  <a class="name" href="../index.html">Matthew Docherty</a>
+  <nav aria-label="Pages"><span class="pages"><a class="link" href="../projects.html" aria-current="page">Projects</a><a class="link" href="../about.html">About</a><a class="link" href="../record.html">Record</a></span><a class="btn line cv" href="../assets/Matthew_Docherty_CV.pdf"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg>CV</a><a class="btn" href="mailto:to_mattd@hotmail.com">Email me</a></nav>
+</div></header>
+<main id="main">
+<div class="band">
+  <img class="bg" src="../assets/backdrop.webp" alt="">
+  <div class="wrap"><section class="pagehead"><a class="crumb" href="../projects.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>All projects</a><h1>Chess</h1><p class="lede">A complete chess game in C#, designed from scratch: legal-move previews, captures, pawn promotion, and check, checkmate and stalemate detection.</p><dl class="strip"><div><dt>Result</dt><dd><span class="kind">Individual</span><span class="grade g-d">Distinction <span class="num">70</span></span></dd></div><div><dt>Type</dt><dd>Game, OOP</dd></div><div><dt>When and who</dt><dd>2024, solo</dd></div><div class="unit-cell"><dt>Unit</dt><dd>Object Oriented Programming <span class="code">COS20007</span></dd></div></dl></section></div>
+</div>
+<div class="wrap">
+<div class="piece">
+  <figure class="fig"><div class="frame"><img src="../media/chess/chess-01.webp" alt="My chess game mid-match, with dots marking the legal moves for the selected piece." loading="eager" width="844" height="892"></div><figcaption>Legal moves are previewed as dots.</figcaption></figure>
+  <p class="angle">Designing before building: the whole class design in UML first, then a game that enforces every rule of chess.</p><section class="brief"><div><h2>My part</h2><p>Solo: my own design, from the UML class diagram to the finished game.</p></div></section>
+  <section class="play" aria-labelledby="h-play"><h2 id="h-play">Play it</h2><p>My original C# classes, running in your browser. Only the drawing and clicks moved from SplashKit to the web.</p><div class="stage" data-src="../play/chess/index.html" data-title="Chess" data-h="auto"><button class="btn big fill" type="button"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>Play chess</button></div></section><script>
+const here = (src) => (src.startsWith(':') ? location.protocol + '//' + location.hostname + src
+  : src.startsWith('/') ? location.origin + src : src);
+document.querySelectorAll('a[data-port-href]').forEach((a) => (a.href = here(a.dataset.portHref)));
+document.querySelectorAll('.stage[data-src]').forEach((s) => s.querySelector('button').addEventListener('click', () => {
+  const f = document.createElement('iframe');
+  f.src = here(s.dataset.src); f.title = s.dataset.title; f.allow = 'fullscreen';
+  if (s.dataset.h === 'auto') f.addEventListener('load', () => {
+    f.contentDocument.documentElement.style.overflow = 'hidden';
+    const fit = () => (f.style.height = f.contentDocument.documentElement.scrollHeight + 'px');
+    new ResizeObserver(fit).observe(f.contentDocument.body); fit();
+  });
+  s.replaceChildren(f); s.classList.add('on');
+}, { once: true }));
+</script>
+  
+  <section class="gallery" aria-label="More pictures"><figure class="fig wide"><div class="frame"><img src="../media/chess/chess-02.webp" alt="UML class diagram: an abstract chess piece with six subclasses, plus the board, the players and the game." loading="lazy" width="1622" height="1090"></div><figcaption>Designed first: the UML class diagram.</figcaption></figure><figure class="fig solo"><div class="frame"><img src="../media/chess/chess-03.webp" alt="Black&#x27;s queen giving check to White&#x27;s king." loading="lazy" width="802" height="856"></div><figcaption>Check detection in action.</figcaption></figure></section>
+  
+  <section class="brief skills"><div><h2>Skills and tools</h2><p>C# object-oriented design, Inheritance and polymorphism (an abstract piece with six subclasses), UML design, SplashKit graphics and mouse input</p></div></section>
+</div>
+<nav class="pager" aria-label="More projects"><a class="prev" href="swinadventure.html"><span>Previous project</span><strong>SwinAdventure text adventure engine</strong></a><a class="next" href="tennis-circuit.html"><span>Next project</span><strong>Tennis scoreboard circuit</strong></a></nav>
+</div>
+<section class="band end" aria-labelledby="h-end">
+  <img class="bg" src="../assets/backdrop.webp" alt="" loading="lazy">
+  <h2 id="h-end">Looking for a 2027 graduate role in business analysis.</h2>
+  <div class="acts"><a class="btn big fill" href="mailto:to_mattd@hotmail.com">Email me</a><a class="btn big ghost" href="../assets/Matthew_Docherty_CV.pdf">Download my CV</a></div>
+  <a class="ats" href="../assets/Matthew_Docherty_CV_ATS.pdf" title="Plain-text CV for applicant tracking systems" aria-label="Plain-text CV for applicant tracking systems"><span aria-hidden="true">🤖</span>ATS CV</a>
+  <p class="facts"><span>Melbourne</span><span>Australian citizen</span><span>Available with two weeks&#x27; notice</span></p>
+</section>
+</main>
+<footer class="wrap foot"><span></span><nav aria-label="Elsewhere"><a href="https://www.linkedin.com/in/matthew-vw-docherty">LinkedIn</a></nav></footer>
+</body>
+</html>

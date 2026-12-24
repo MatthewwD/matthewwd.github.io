@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Scout, Matthew Docherty</title>
+<meta name="description" content="Finds graduate business analyst jobs every morning, lets me decide on each with a swipe, and drafts a tailored letter and resume for the ones I want. I always send them myself.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Scout, Matthew Docherty">
+<meta property="og:description" content="Finds graduate business analyst jobs every morning, lets me decide on each with a swipe, and drafts a tailored letter and resume for the ones I want. I always send them myself.">
+<meta property="og:site_name" content="Matthew Docherty">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Matthew Docherty">
+<meta property="article:author" content="https://www.linkedin.com/in/matthew-vw-docherty">
+<meta property="article:published_time" content="2026-12-24T14:03:25+11:00">
+<meta name="publish_date" property="og:publish_date" content="2026-12-24T14:03:25+11:00">
+<meta property="og:url" content="https://matthewwd.github.io/work/vibe-scout.html">
+<meta property="og:image" content="https://matthewwd.github.io/media/vibe-scout/share.jpg?v=4b4a24e6">
+<link rel="canonical" href="https://matthewwd.github.io/work/vibe-scout.html">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/icon-32.png">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<meta name="theme-color" content="#16120f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Hanken+Grotesk:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../assets/site.css?v=9a92c613">
+<link rel="preload" as="image" href="../assets/backdrop.webp">
+<script src="../assets/site.js?v=025d49f5" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap top">
+  <a class="name" href="../index.html">Matthew Docherty</a>
+  <nav aria-label="Pages"><span class="pages"><a class="link" href="../projects.html" aria-current="page">Projects</a><a class="link" href="../about.html">About</a><a class="link" href="../record.html">Record</a></span><a class="btn line cv" href="../assets/Matthew_Docherty_CV.pdf"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg>CV</a><a class="btn" href="mailto:to_mattd@hotmail.com">Email me</a></nav>
+</div></header>
+<main id="main">
+<div class="band">
+  <img class="bg" src="../assets/backdrop.webp" alt="">
+  <div class="wrap"><section class="pagehead"><a class="crumb" href="../projects.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>All projects</a><h1>Scout</h1><p class="lede">Finds graduate business analyst jobs every morning, lets me decide on each with a swipe, and drafts a tailored letter and resume for the ones I want. I always send them myself.</p><dl class="strip"><div><dt>Built</dt><dd><span class="kind now">In progress</span><span class="own">My own project</span></dd></div><div><dt>Type</dt><dd>Job search assistant</dd></div><div><dt>When and who</dt><dd>2026, in my own time, ongoing</dd></div></dl></section></div>
+</div>
+<div class="wrap">
+<div class="piece">
+  <figure class="fig"><div class="frame"><img src="../media/vibe-scout/vibe-scout-01.webp" alt="Scout on a phone: a card for a made-up Graduate Business Analyst job at Northwind Health, with the salary range, the drive time and distance, and Skip and Draft it buttons below." loading="eager" width="899" height="1600"></div><figcaption>One job per card, with what I need to decide in a few seconds. Swipe right to draft, left to skip. (A made-up job for the demo.)</figcaption></figure>
+  <p class="angle">Designing around hard constraints instead of fighting them (job sites don&#x27;t allow bots, so it never applies for me), keeping a person in charge of every decision that matters, and building a check that stops AI-written text from claiming anything that isn&#x27;t true.</p><section class="brief"><div><h2>My part</h2><p>Product owner and analyst. I set the rules for what it may and may not do, chose the designs and tested it on real job ads. The code was written with Claude Code, under my direction.</p></div></section>
+  
+  <div class="story"><section class="chapter"><h2>The problem</h2><p>Job hunting for a graduate role means checking several job sites every day and rewriting a cover letter for every application. Most of that time goes on searching and reformatting, not on deciding which jobs are worth it.</p></section><section class="chapter"><h2>How I worked</h2><ul><li>Questioned the idea hard before building: what should be automatic, what must stay mine, and what the job sites allow. The answer set the shape of the app: it finds and drafts, and I decide and submit.</li><li>Dropped a feature after trying it: an AI score for how well each job fits me. It added noise without changing my decisions, so now I judge every job myself, with a swipe.</li><li>Built a truth check: every claim in a drafted letter is checked against my master resume, so it can&#x27;t invent experience I don&#x27;t have.</li><li>Designed for two moments: a quick swipe through new jobs on my phone in the morning, and the laptop for reading and sending the full application.</li><li>Set limits up front: a weekly cap on letters and a monthly cap on AI spending, with a warning before it gets close.</li><li>Kept the resume growing: once a month it suggests new skills and projects from my recent work, and nothing is added until I approve it.</li></ul></section><section class="chapter"><h2>How it works</h2><p>Each morning it gathers new ads from an open job-search API, employers&#x27; own job pages and the job alerts I forward to it, keeps the ones on my track and salary, and works out the travel time to each. One phone note says how many are waiting. Swiping right finds the full ad and drafts a letter and a tailored resume as PDFs; swiping left skips. Two weeks after I send one, it reminds me to follow up.</p></section><section class="chapter"><h2>Private by design</h2><p>It runs on my home server, only my own devices can reach it, and it never submits anything or signs in to a job site for me.</p></section></div>
+  
+  
+  <section class="brief skills"><div><h2>Skills and tools</h2><p>Requirements elicitation, Constraint analysis, Process design, Human-in-the-loop design, Quality control, Python, SQLite, AI-assisted development</p></div></section>
+</div>
+<nav class="pager" aria-label="More projects"><a class="prev" href="vibe-penny.html"><span>Previous project</span><strong>Penny</strong></a><a class="next" href="assignment-tracker.html"><span>Next project</span><strong>Assignment Tracker</strong></a></nav>
+</div>
+<section class="band end" aria-labelledby="h-end">
+  <img class="bg" src="../assets/backdrop.webp" alt="" loading="lazy">
+  <h2 id="h-end">Looking for a 2027 graduate role in business analysis.</h2>
+  <div class="acts"><a class="btn big fill" href="mailto:to_mattd@hotmail.com">Email me</a><a class="btn big ghost" href="../assets/Matthew_Docherty_CV.pdf">Download my CV</a></div>
+  <a class="ats" href="../assets/Matthew_Docherty_CV_ATS.pdf" title="Plain-text CV for applicant tracking systems" aria-label="Plain-text CV for applicant tracking systems"><span aria-hidden="true">🤖</span>ATS CV</a>
+  <p class="facts"><span>Melbourne</span><span>Australian citizen</span><span>Available with two weeks&#x27; notice</span></p>
+</section>
+</main>
+<footer class="wrap foot"><span></span><nav aria-label="Elsewhere"><a href="https://www.linkedin.com/in/matthew-vw-docherty">LinkedIn</a></nav></footer>
+</body>
+</html>

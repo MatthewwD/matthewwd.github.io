@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chess</title>
+<base href="./">
+<style>
+  html, body { margin: 0; background: #16120f; color: #f4ede6; font: 500 16px/1.4 "Hanken Grotesk", system-ui, sans-serif; }
+  main { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 12px; }
+  canvas { width: min(100%, 560px); aspect-ratio: 1; border-radius: 10px; touch-action: manipulation; cursor: pointer; display: block; }
+  .bar { width: min(100%, 560px); display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+  #status { font-variant-numeric: tabular-nums; }
+  button { font: 600 15px/1 inherit; font-family: inherit; color: #ee8f66; background: none; border: 0; box-shadow: inset 0 0 0 1.5px #ee8f66; border-radius: 10px; height: 40px; padding: 0 16px; cursor: pointer; }
+  button:active { transform: scale(.97); }
+  #loading { position: absolute; inset: 0; display: grid; place-items: center; color: #b9c2cc; }
+</style>
+</head>
+<body>
+<main>
+  <canvas id="board" width="560" height="560" aria-label="Chess board"></canvas>
+  <div class="bar"><span id="status" aria-live="polite">Loading the game…</span><button id="new" type="button">New game</button></div>
+</main>
+<script>
+// Draws what the game sends (SplashKitWeb.cs) and passes clicks back, in the game's own 560 by 560 pixels.
+window.chessCanvas = (() => {
+  const canvas = document.getElementById("board"), ctx = canvas.getContext("2d"), images = {};
+  const load = (url) => images[url] || (images[url] = new Promise((ok) => { const i = new Image(); i.onload = () => ok(i); i.src = url; }));
+  const ready = {};
+  return {
+    preload: (urls) => Promise.all(urls.map((u) => load(u).then((i) => (ready[u] = i)))),
+    draw(cmds) {
+      for (const c of cmds) {
+        if (c[0] === "clear") { ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, 560, 560); }
+        else if (c[0] === "rect") { ctx.fillStyle = c[1]; ctx.fillRect(c[2], c[3], c[4], c[5]); }
+        else if (c[0] === "circle") { ctx.fillStyle = c[1]; ctx.beginPath(); ctx.arc(c[2], c[3], c[4], 0, Math.PI * 2); ctx.fill(); }
+        else if (c[0] === "image" && ready[c[1]]) ctx.drawImage(ready[c[1]], c[2], c[3]);
+      }
+    },
+  };
+})();
+</script>
+<script src="_framework/blazor.webassembly.js" autostart="false"></script>
+<script>
+(async () => {
+  const status = document.getElementById("status"), canvas = document.getElementById("board");
+  const kinds = ["pawn", "rook", "knight", "bishop", "queen", "king"];
+  await chessCanvas.preload(["black", "white"].flatMap((c) => kinds.map((k) => `sprites/chess_piece_2_${c}_${k}.png`)));
+  await Blazor.start();
+  const call = (name, ...args) => DotNet.invokeMethod("ChessWeb", name, ...args);
+  status.textContent = call("NewGame");
+  canvas.addEventListener("click", (e) => {
+    const r = canvas.getBoundingClientRect();
+    status.textContent = call("Click", (e.clientX - r.left) * 560 / r.width, (e.clientY - r.top) * 560 / r.height);
+  });
+  document.getElementById("new").addEventListener("click", () => (status.textContent = call("NewGame")));
+})();
+</script>
+</body>
+</html>
